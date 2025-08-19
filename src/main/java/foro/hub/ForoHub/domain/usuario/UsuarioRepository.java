@@ -1,0 +1,10 @@
+package foro.hub.ForoHub.domain.usuario;
+
+import jakarta.validation.constraints.NotBlank;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
+    Optional<Usuario> findByNombre(@NotBlank String autor);
+}
